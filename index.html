@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>CRUD Álbumes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🎵 Colección de Álbumes</h1>
+
+  <!-- FORMULARIO -->
+  <div id="formulario">
+    <h2 id="form-title">Registrar Álbum</h2>
+
+    <label>Título</label>
+    <input type="text" id="titulo" placeholder="Ej. Thriller" />
+
+    <label>Artista</label>
+    <input type="text" id="artista" placeholder="Ej. Michael Jackson" />
+
+    <label>Año</label>
+    <input type="number" id="anio" placeholder="Ej. 1982" />
+
+    <label>Género</label>
+    <select id="genero">
+      <option value="">-- Selecciona --</option>
+      <option>Pop</option>
+      <option>Rock</option>
+      <option>Hip-Hop</option>
+      <option>Jazz</option>
+      <option>Electrónica</option>
+      <option>Reggaeton</option>
+      <option>Metal</option>
+      <option>Otro</option>
+    </select>
+
+    <div id="botones">
+      <button id="btn-guardar" onclick="guardarAlbum()">💾 Guardar</button>
+      <button id="btn-cancelar" onclick="cancelarEdicion()" class="hidden">✖ Cancelar</button>
+    </div>
+  </div>
+
+  <!-- TABLA -->
+  <h2>Lista de Álbumes</h2>
+  <p id="mensaje-vacio">No hay álbumes registrados aún.</p>
+
+  <table id="tabla-albumes">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Título</th>
+        <th>Artista</th>
+        <th>Año</th>
+        <th>Género</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="cuerpo-tabla"></tbody>
+  </table>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
